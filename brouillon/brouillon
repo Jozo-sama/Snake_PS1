@@ -1,0 +1,35 @@
+global head_left_tim
+head_left_tim:
+    incbin 'head_left.tim'
+
+    global head_right_tim
+head_right_tim:
+    incbin 'head_right.tim'
+
+    global head_up_tim
+head_up_tim:
+    incbin 'head_up.tim'
+
+    global tail_down_tim
+tail_down_tim:
+    incbin 'tail_down.tim'
+
+    global tail_left_tim
+tail_left_tim:
+    incbin 'tail_left.tim'
+
+    global tail_right_tim
+tail_right_tim:
+    incbin 'tail_right.tim'
+
+    global tail_up_tim
+tail_up_tim:
+    incbin 'tail_up.tim'
+
+    global head_down_tim
+head_down_tim:
+    incbin 'head_down.tim'
+
+    global body_horizontal_tim
+body_horizontal_tim:
+    incbin 'body_horizontal.tim'

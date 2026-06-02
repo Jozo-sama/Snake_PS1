@@ -1,0 +1,16 @@
+.\img2tim pomme.png -org 640 224 -plt 448 480 -bpp 8 -o pomme.tim
+.\img2tim body_bl.png -org 640 208 -plt 416 480 -bpp 8 -o body_bl.tim
+.\img2tim body_br.png -org 640 192 -plt 384 480 -bpp 8 -o body_br.tim
+.\img2tim body_horizontal.png -org 640 176 -plt 352 480 -bpp 8 -o body_h.tim
+.\img2tim body_tl.png -org 640 160 -plt 320 480 -bpp 8 -o body_tl.tim
+.\img2tim body_tr.png -org 640 144 -plt 288 480 -bpp 8 -o body_tr.tim
+.\img2tim body_vertical.png -org 640 128 -plt 256 480 -bpp 8 -o body_v.tim
+.\img2tim head_up.png -org 640 112 -plt 224 480 -bpp 8 -o head_u.tim
+.\img2tim head_down.png -org 640 96 -plt 192 480 -bpp 8 -o head_d.tim
+.\img2tim head_left.png -org 640 80 -plt 160 480 -bpp 8 -o head_l.ti
+.\img2tim head_right.png -org 640 64 -plt 128 480 -bpp 8 -o head_r.tim
+.\img2tim tail_down.png -org 640 48 -plt 96 480 -bpp 8 -o tail_d.tim
+.\img2tim tail_left.png -org 640 32 -plt 64 480 -bpp 8 -o tail_l.tim
+.\img2tim tail_right.png -org 640 16 -plt 32 480 -bpp 8 -o tail_r.tim
+.\img2tim tail_up.png -org 640 0 -plt 0 480 -bpp 8 -o tail_u.tim
+.\img2tim back.png -org 656 0 -plt 480 480 -bpp 8 -o back.tim
